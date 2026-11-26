@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Help center
+    url: https://venol.io/docs
+    about: Guides for every screen, setting and installation step.
+  - name: Security issue
+    url: https://venol.io/.well-known/security.txt
+    about: Report security issues privately, never in a public issue.
